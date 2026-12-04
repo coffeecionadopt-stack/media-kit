@@ -9,26 +9,26 @@ import type { T } from './i18n'
 const IG = 'https://www.instagram.com/coffeecionado.pt/reel/'
 
 export const period = {
-  label: { pt: '18 out – 17 nov 2026', en: '18 Oct – 17 Nov 2026' } as T,
-  exportedOn: '18/11/2026',
+  label: { pt: '3 nov – 3 dez 2026', en: '3 Nov – 3 Dec 2026' } as T,
+  exportedOn: '04/12/2026',
 }
 
 export const followers = {
-  instagram: 14_879,
+  instagram: 16_000,
   tiktok: 1_600,
   youtube: 246,
 }
 
 /** Instagram account totals for the period (Edits export). */
 export const last30 = {
-  views: 1_100_000,
-  accountsReached: 561_000,
-  reels: 10,
-  likes: 40_000,
+  views: 1_300_000,
+  accountsReached: 617_000,
+  reels: 9,
+  likes: 45_000,
   comments: 1_200,
-  reposts: 554,
+  reposts: 603,
   shares: 11_000,
-  saves: 2_700,
+  saves: 2_900,
 }
 
 export type Reel = {
@@ -56,14 +56,14 @@ export const reels: Reel[] = [
     title: { pt: 'Coffee cart na mala do carro', en: 'Coffee cart in the car boot' },
     published: '2026-11-07',
     durationSec: 48,
-    views: 672_000,
-    accounts: 485_000,
-    avgWatchSec: 25.61,
-    likes: 25_000,
-    comments: 707,
-    reposts: 362,
-    shares: 7_200,
-    saves: 1_400,
+    views: 771_000,
+    accounts: 552_000,
+    avgWatchSec: 25.68,
+    likes: 29_000,
+    comments: 801,
+    reposts: 424,
+    shares: 8_100,
+    saves: 1_600,
   },
   {
     id: 'marathon',
